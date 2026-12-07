@@ -68,9 +68,6 @@ a {
   column-count: 2;
 }
 
-img {
-    height: 100px;
-}
 
 .aboutITSection {
     min-height: 70vh;
@@ -103,4 +100,23 @@ img {
 
 .card p {
     padding: 1em 10px 10px;
+}
+
+.fourthSection {
+  background-color: #eaeaea;
+  min-height: 30vh;
+  width: 100%;
+
+  padding: 5vh 10% 5vh;
+  color: #333333;
+  text-align: center;
+}
+
+.fourthSection h2 {
+  font-size: 2em;
+  font: bold;
+}
+
+.fourthSection p {
+  padding-top: 2em;
 }
