@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+.welcomeSection {
+    color: white;
+    text-align: center;
+    min-height: 70vh;
+    width: 100%;
+    padding: 20vh 10% 0;
+
+
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../image/background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.welcomeSection h1 {
+    font-size: 2.5em;
+}
+
+.welcomeSection p {
+    padding-top: 2em;
+    font-size: 1.5em;
+}
+
+.welcomeSection button {
+    height: 3em;
+    width: 7em;
+    margin: 2em 0 2em;
+    color: white;
+    font-size: 1.5em;
+    border: 1px solid grey;
+    background-color: #333333;
+}
+
+.welcomeSection button:hover {
+    background-color: #EAEAEA;
+    color: #333333;
+    cursor: pointer;
+}
