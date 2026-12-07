@@ -68,38 +68,37 @@ a {
   column-count: 2;
 }
 
-
 .aboutITSection {
-    min-height: 70vh;
-    width: 100%;
-    padding: 5vh 10% 5vh;
-    background-color: #333333;
-    column-count: 3;
+  min-height: 70vh;
+  width: 100%;
+  padding: 5vh 10% 5vh;
+  background-color: #333333;
+  column-count: 3;
 }
 
 .card {
-    background-color: #eaeaea;
-    min-height: 60vh; 
-    width: 100%;
-    text-align: center;
-    overflow: hidden;
-    color: #333333;
-    min-width: 150px;
+  background-color: #eaeaea;
+  min-height: 60vh;
+  width: 100%;
+  text-align: center;
+  overflow: hidden;
+  color: #333333;
+  min-width: 150px;
 }
 
 .card img {
-    min-height: 30vh;
-    width: 100%;
-    object-fit: cover;
+  min-height: 30vh;
+  width: 100%;
+  object-fit: cover;
 }
 
 .card h2 {
-    padding: 1em 10px 0;
-    font-size: 1.5em;
+  padding: 1em 10px 0;
+  font-size: 1.5em;
 }
 
 .card p {
-    padding: 1em 10px 10px;
+  padding: 1em 10px 10px;
 }
 
 .fourthSection {
@@ -119,4 +118,41 @@ a {
 
 .fourthSection p {
   padding-top: 2em;
+}
+
+.contactSection {
+  min-height: 50vh;
+  column-count: 2;
+  column-gap: 0;
+  text-align: center;
+  color: white;
+}
+
+
+.contact {
+  min-height: 50vh;
+  background-color: #2690d4;
+}
+
+.contact h2 {
+    font-size: 2em;
+    padding: 10vh 10px 0;
+}
+
+.contact p {
+    padding: 10vh 10px 10px;
+}
+
+.aboutCompany {
+  min-height: 50vh;
+  background-color: #333;
+}
+
+.aboutCompany h2 {
+    font-size: 2em;
+    padding: 10vh 10px 0;
+}
+
+.aboutCompany p {
+    padding: 10vh 10px 10px;
 }
