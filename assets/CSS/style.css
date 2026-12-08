@@ -156,3 +156,15 @@ a {
 .aboutCompany p {
     padding: 10vh 10px 10px;
 }
+
+.projectBySection {
+    height: 10vh;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+.projectBySection p {
+    display: inline-block;
+    padding: 4vh;
+}
