@@ -70,20 +70,21 @@ a {
 
 .aboutITSection {
   min-height: 70vh;
-  width: 100%;
   padding: 5vh 10% 5vh;
   background-color: #333333;
-  column-count: 3;
+}
+.aboutITSection ul {
+  font-size: 0;
+  text-align: center;
 }
 
 .card {
-  background-color: #eaeaea;
-  min-height: 60vh;
-  width: 100%;
-  text-align: center;
-  overflow: hidden;
-  color: #333333;
-  min-width: 150px;
+  background-color: white;
+  display: inline-block;
+  vertical-align: top;
+  width: 20%;
+  margin: 0 2%;
+  font-size: 16px;
 }
 
 .card img {
@@ -98,7 +99,7 @@ a {
 }
 
 .card p {
-  padding: 1em 10px 10px;
+  padding: 1em 10px 20px;
 }
 
 .fourthSection {
@@ -128,19 +129,18 @@ a {
   color: white;
 }
 
-
 .contact {
   min-height: 50vh;
   background-color: #2690d4;
 }
 
 .contact h2 {
-    font-size: 2em;
-    padding: 10vh 10px 0;
+  font-size: 2em;
+  padding: 10vh 10px 0;
 }
 
 .contact p {
-    padding: 10vh 10px 10px;
+  padding: 10vh 10px 10px;
 }
 
 .aboutCompany {
@@ -149,22 +149,22 @@ a {
 }
 
 .aboutCompany h2 {
-    font-size: 2em;
-    padding: 10vh 10px 0;
+  font-size: 2em;
+  padding: 10vh 10px 0;
 }
 
 .aboutCompany p {
-    padding: 10vh 10px 10px;
+  padding: 10vh 10px 10px;
 }
 
 .projectBySection {
-    height: 10vh;
-    background-color: black;
-    color: white;
-    text-align: center;
+  height: 10vh;
+  background-color: black;
+  color: white;
+  text-align: center;
 }
 
 .projectBySection p {
-    display: inline-block;
-    padding: 4vh;
+  display: inline-block;
+  padding: 4vh;
 }
