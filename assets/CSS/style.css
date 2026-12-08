@@ -11,7 +11,6 @@ a {
   color: white;
   text-align: center;
   min-height: 70vh;
-  width: 100%;
   padding: 20vh 10% 20px;
 
   background-image:
@@ -31,8 +30,6 @@ a {
 }
 
 .welcomeSection .btn {
-  height: 3em;
-  width: 7em;
   padding: 15px;
   color: white;
   font-size: 1.5em;
@@ -49,7 +46,6 @@ a {
 .secondSection {
   background-color: #eaeaea;
   min-height: 30vh;
-  width: 100%;
 
   padding: 5vh 10% 5vh;
   color: #333333;
@@ -58,7 +54,6 @@ a {
 
 .secondSection h2 {
   font-size: 2em;
-  font: bold;
 }
 
 .secondSection p {
@@ -81,7 +76,7 @@ a {
   background-color: white;
   display: inline-block;
   vertical-align: top;
-  width: 20%;
+  width: 23%;
   margin: 0 2%;
   font-size: 16px;
 }
@@ -104,7 +99,6 @@ a {
 .fourthSection {
   background-color: #eaeaea;
   min-height: 30vh;
-  width: 100%;
 
   padding: 5vh 10% 5vh;
   color: #333333;
