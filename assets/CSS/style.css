@@ -12,7 +12,7 @@ a {
   text-align: center;
   min-height: 70vh;
   width: 100%;
-  padding: 20vh 10% 0;
+  padding: 20vh 10% 20px;
 
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
@@ -23,25 +23,24 @@ a {
 
 .welcomeSection h1 {
   font-size: 2.5em;
-  font: bold;
 }
 
 .welcomeSection p {
-  padding-top: 2em;
+  padding: 2em 0 2em;
   font-size: 1.5em;
 }
 
-.welcomeSection button {
+.welcomeSection .btn {
   height: 3em;
   width: 7em;
-  margin: 2em 0 2em;
+  padding: 15px;
   color: white;
   font-size: 1.5em;
   border: 1px solid grey;
   background-color: #333333;
 }
 
-.welcomeSection button:hover {
+.welcomeSection .btn:hover {
   background-color: #eaeaea;
   color: #333333;
   cursor: pointer;
@@ -114,7 +113,6 @@ a {
 
 .fourthSection h2 {
   font-size: 2em;
-  font: bold;
 }
 
 .fourthSection p {
